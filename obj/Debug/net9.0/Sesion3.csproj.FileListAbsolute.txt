@@ -1,0 +1,4 @@
+C:\Users\erick\Documents\C# Programación ÑAM\Sesion3\obj\Debug\net9.0\Sesion3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\erick\Documents\C# Programación ÑAM\Sesion3\obj\Debug\net9.0\Sesion3.AssemblyInfoInputs.cache
+C:\Users\erick\Documents\C# Programación ÑAM\Sesion3\obj\Debug\net9.0\Sesion3.AssemblyInfo.cs
+C:\Users\erick\Documents\C# Programación ÑAM\Sesion3\obj\Debug\net9.0\Sesion3.csproj.CoreCompileInputs.cache
